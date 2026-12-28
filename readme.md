@@ -76,7 +76,8 @@
 ---
 ## 📚 학술 문헌 탐색과 관리
 
-- 
+
+- [학술 문헌 번역 가이드](https://github.com/KimPandas/ok/blob/main/md/translate.md)
 
 
 
