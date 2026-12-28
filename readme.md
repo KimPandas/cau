@@ -85,7 +85,8 @@
 - **학술 문헌 탐색 및 관리**
   - [학술 DB 문헌 검색](https://github.com/KimPandas/ok/blob/main/md/papers1.md)
   - [논문 탐색 전용 AI 활용](https://github.com/KimPandas/ok/blob/main/md/papers2.md)
-
+  - [생성형 AI 연계 요약·번역](https://github.com/KimPandas/ok/blob/main/md/papers3.md)
+  - [출처·환각 검증](https://github.com/KimPandas/ok/blob/main/md/papers4.md)
 
 ---
 
