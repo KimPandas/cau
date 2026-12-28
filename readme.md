@@ -27,26 +27,11 @@
 ## 🧭 AI 시대의 학습 가이드
 - [AI 시대, 우리는 어디까지 스스로 공부해야 할까?](https://github.com/KimPandas/ok/blob/main/md/how_study.md)
 
-
-
----
-
-
-
-## 📚 데이터 분석 입문
-
-- [데이터 분석 입문](https://github.com/KimPandas/ok/blob/main/md/intro.md)
-
-- [데이터 분석 패키지 버전 안내](https://github.com/KimPandas/ok/blob/main/md/version.md)
-
-- [데이터 분석 패키지 설치 안내](https://github.com/KimPandas/ok/blob/main/md/install.md)
-
-- [구글 코랩 가이드](https://melodious-swamp-2f3.notion.site/1a7354f4bea18088bfe9d0551b4de19b)
-
 ---
 
 ## 📚 파이썬으로 빅데이터 다루기 체험
 
+* [구글 코랩 가이드](https://melodious-swamp-2f3.notion.site/1a7354f4bea18088bfe9d0551b4de19b)
 
 * **[파이썬으로 빅데이터 다루기](https://github.com/KimPandas/ss/blob/main/ipynb/01_%ED%8C%90%EB%8B%A4%EC%8A%A4%EB%A1%9C_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%8B%A4%EB%A3%A8%EA%B8%B0_%EC%B2%B4%ED%97%98.ipynb)**
 
@@ -67,6 +52,20 @@
   <img src=https://i.postimg.cc/Sj03MPPF/2k8z-B.jpg, width=200>
 
 ---
+
+
+## 📚 데이터 분석 입문
+
+- [데이터 분석 입문](https://github.com/KimPandas/ok/blob/main/md/intro.md)
+
+- [데이터 분석 패키지 버전 안내](https://github.com/KimPandas/ok/blob/main/md/version.md)
+
+- [데이터 분석 패키지 설치 안내](https://github.com/KimPandas/ok/blob/main/md/install.md)
+
+- [구글 코랩 가이드](https://melodious-swamp-2f3.notion.site/1a7354f4bea18088bfe9d0551b4de19b)
+
+---
+
 ## 📊 시각화
 
 * **[파이썬 시각화](https://github.com/KimPandas/ss/blob/main/ipynb/%ED%8C%8C%EC%9D%B4%EC%8D%AC_%EC%8B%9C%EA%B0%81%ED%99%94.ipynb)**
