@@ -131,5 +131,5 @@
 ---
 
 ## 📊 분석 결과 배포하기
-- 구글 코랩으로 배포
+- [구글 코랩 + 구글 드라이브로 배포](https://github.com/KimPandas/ok/blob/main/md/release.md)
 - [클로드 코드와 깃 + 깃허브 배포](https://github.com/KimPandas/ok/blob/main/md/claude3.md)
