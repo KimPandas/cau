@@ -25,7 +25,7 @@
 ---
 
 ## 🧭 AI 시대의 학습 가이드
-- [AI 시대, 우리는 어디까지 스스로 공부해야 할까?]
+- [AI 시대, 우리는 어디까지 스스로 공부해야 할까?](https://github.com/KimPandas/ok/blob/main/md/how_study.md)
 
 
 
