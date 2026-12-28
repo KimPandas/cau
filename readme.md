@@ -42,7 +42,6 @@
   **주요 내용:** 공식 사이트 접속 및 회원가입, 무료 회원 기본 기능 안내, 유료 회원(Pro) 등록 방법 안내
 
 - 클로드 코드(Claude Code) 가이드
-
   * [클로드 코드 기본 가이드]
   * [클로드 코드의 학술적 활용 가이드]
   * [클로드 코드와 깃 + 깃허브 배포 가이드]
@@ -78,13 +77,11 @@
 ## 📚 학술 문헌 탐색과 관리
 
 - **Zotero 활용 가이드**
-
   - [Zotero 소개 및 기본 설치](https://github.com/KimPandas/ok/blob/main/md/zotero1.md)
   - [문서 작성 도구 × Zotero 인용 연동](https://github.com/KimPandas/ok/blob/main/md/zotero2.md)
   - [Zotero 플러그인 활용 학술 문헌 번역](https://github.com/KimPandas/ok/blob/main/md/translate.md)
 
 - **학술 문헌 탐색 및 관리**
-
   - [학술 DB 문헌 검색](https://github.com/KimPandas/ok/blob/main/md/papers1.md)
   - [논문 탐색 전용 AI 활용](https://github.com/KimPandas/ok/blob/main/md/papers2.md)
   - [생성형 AI 연계 요약·번역](https://github.com/KimPandas/ok/blob/main/md/papers3.md)
