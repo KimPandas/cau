@@ -39,7 +39,7 @@
 
 - [클로드 입문자 가이드](https://github.com/KimPandas/ok/blob/main/md/claude1.md)
 
-  **주요 내용:** 공식 사이트 접속 및 회원가입, 무료 회원(Free) 기본 사용법, 유료 회원(Pro) 등록 방법 안내
+  **주요 내용:** 공식 사이트 접속 및 회원가입, 무료 회원 기본 기능 안내, 유료 회원(Pro) 등록 방법 안내
 
 - 클로드 코드(Claude Code) 가이드
 
