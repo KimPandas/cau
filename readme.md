@@ -52,6 +52,15 @@
   <img src=https://i.postimg.cc/Sj03MPPF/2k8z-B.jpg, width=200>
 
 ---
+## 📚 학술 문헌 탐색·관리와 생성형 AI(Claude) 활용
+
+- 
+
+
+
+
+
+---
 
 
 ## 📚 데이터 분석 입문
