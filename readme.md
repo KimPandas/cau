@@ -24,6 +24,15 @@
 
 ---
 
+## 🧭 AI 시대의 학습 가이드
+- [AI 시대, 우리는 어디까지 스스로 공부해야 할까?]
+
+
+
+---
+
+
+
 ## 📚 데이터 분석 입문
 
 - [데이터 분석 입문](https://github.com/KimPandas/ok/blob/main/md/intro.md)
