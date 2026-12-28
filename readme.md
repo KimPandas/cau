@@ -49,12 +49,12 @@
 
 ---
 ## 📚 기초 파이썬 강의 수강 신청 안내
-
-- [기초 파이썬 수강 신청 가이드](https://github.com/KimPandas/ok/blob/main/md/class.md)
   
 - 수강 혜택: 전액 지원 쿠폰을 통해 무료로 등록 가능합니다.
   
 - 본 강의를 수강하시는 분들에 한합니다. (수강생이 아닌 분들이 사용할 경우 불이익이 있을 수 있습니다.)
+
+- [기초 파이썬 수강 신청 가이드](https://github.com/KimPandas/ok/blob/main/md/class.md)
 
 ---
 ## 📚 학술 문헌 탐색·관리와 생성형 AI(Claude) 활용
