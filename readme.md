@@ -22,15 +22,17 @@
 * **협업 및 연구 재현:** 코드와 연구 산출물을 체계적으로 버전 관리하여 타인과 공유하고 동일한 결과를 재현할 수 있는 능력
 
 
----
-
-## 🧭 AI 시대의 학습 가이드
-- [AI 시대, 우리는 어디까지 스스로 공부해야 할까?](https://github.com/KimPandas/ok/blob/main/md/how_study.md)
 
 ---
 ## 🧭 강의 자료 포크(Fork) 가이드
 
 - [강의 자료 포크 가이드](https://github.com/KimPandas/ok/blob/main/md/fork.md)
+
+---
+
+## 🧭 AI 시대의 학습 가이드
+- [AI 시대, 우리는 어디까지 스스로 공부해야 할까?](https://github.com/KimPandas/ok/blob/main/md/how_study.md)
+
 
 ---
 
