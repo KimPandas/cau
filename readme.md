@@ -57,7 +57,7 @@
 - [기초 파이썬 수강 신청 가이드](https://github.com/KimPandas/ok/blob/main/md/class.md)
 
 ---
-## 📚 학술 문헌 탐색·관리와 생성형 AI(Claude) 활용
+## 📚 학술 문헌 탐색·관리와 생성형 AI 활용
 
 - 
 
