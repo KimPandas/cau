@@ -98,8 +98,3 @@
 
 * **[타이타닉 EDA](https://github.com/KimPandas/ss/blob/main/ipynb/%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_EDA.ipynb)** 🔗 [코랩 링크](https://colab.research.google.com/github/KimPandas/ss/blob/main/ipynb/%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_EDA.ipynb)
 
----
-
-
-- **[제출 링크](https://battery.jnu.ac.kr/battery/20427/subview.do)**
-- 위 링크에 접속하여 안내에 따라 필요한 자료 업로드 및 제출해 주세요.
