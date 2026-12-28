@@ -74,11 +74,13 @@
 
 
 ---
+
 ## 📚 학술 문헌 탐색과 관리
 
-
-- [학술 문헌 번역 가이드](https://github.com/KimPandas/ok/blob/main/md/translate.md)
-
+- **Zotero 활용 가이드**
+  - [Zotero 소개 및 기본 설치](https://github.com/KimPandas/ok/blob/main/md/zotero1.md)
+  - [문서 작성 도구 × Zotero 인용 연동](https://github.com/KimPandas/ok/blob/main/md/zotero2.md)
+  - [Zotero 플러그인 활용 학술 문헌 번역](https://github.com/KimPandas/ok/blob/main/md/translate.md)
 
 
 
