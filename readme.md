@@ -121,3 +121,15 @@
 * **[빅데이터 다루기(증권사 데이터)](https://github.com/KimPandas/ss/blob/main/ipynb/%EC%A6%9D%EA%B6%8C%EC%82%AC_%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%9E%94%EA%B3%A0_%EB%B6%84%EC%84%9D.ipynb)** 🔗 [코랩 링크](https://colab.research.google.com/github/KimPandas/ss/blob/main/ipynb/%EC%A6%9D%EA%B6%8C%EC%82%AC_%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%9E%94%EA%B3%A0_%EB%B6%84%EC%84%9D.ipynb)
 * **[타이타닉 EDA](https://github.com/KimPandas/ss/blob/main/ipynb/%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_EDA.ipynb)** 🔗 [코랩 링크](https://colab.research.google.com/github/KimPandas/ss/blob/main/ipynb/%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_EDA.ipynb)
 
+---
+
+## 📊 [실전 실습] 공정 데이터 블라인드 트러블 탐지
+- [실습 시나리오 및 단계별 가이드](https://github.com/KimPandas/ok/tree/main/md)
+- 🔗 [실습 ipynb 파일 링크](https://colab.research.google.com/github/KimPandas/cnu/blob/main/files/ipynb/cheme(%EC%97%B0%EC%8A%B5).ipynb)
+- [분석 결과](https://github.com/KimPandas/cnu/blob/main/files/ipynb/cheme.ipynb)
+
+---
+
+## 📊 분석 결과 배포하기
+- 구글 코랩으로 배포
+- [클로드 코드와 깃 + 깃허브 배포](https://github.com/KimPandas/ok/blob/main/md/claude3.md)
