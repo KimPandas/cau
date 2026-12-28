@@ -1,6 +1,6 @@
 # 디지털 리터러시 특강
 
-<img src=https://i.postimg.cc/Dzn5rbMV/jung-angdae.png, width=600>
+<img src=https://i.postimg.cc/Dzn5rbMV/jung-angdae.png>
 
 > **강사**: 김판다
 > 
