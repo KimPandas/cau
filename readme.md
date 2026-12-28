@@ -44,9 +44,9 @@
 <br>
 
 - 클로드 코드(Claude Code) 가이드
-  * [클로드 코드 기본 가이드]()
+  * [클로드 코드 기본 가이드](https://github.com/KimPandas/ok/blob/main/md/claude2.md)
   * [클로드 코드의 학술적 활용 가이드](https://github.com/KimPandas/ok/blob/main/md/papers3.md)
-  * [클로드 코드와 깃 + 깃허브 배포 가이드]()
+  * [클로드 코드와 깃 + 깃허브 배포 가이드](https://github.com/KimPandas/ok/blob/main/md/claude3.md)
 
 
 ---
