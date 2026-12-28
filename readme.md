@@ -28,6 +28,11 @@
 - [AI 시대, 우리는 어디까지 스스로 공부해야 할까?](https://github.com/KimPandas/ok/blob/main/md/how_study.md)
 
 ---
+## 🧭 강의 자료 포크(Fork) 가이드
+
+- [강의 자료 포크 가이드](https://github.com/KimPandas/ok/blob/main/md/fork.md)
+
+---
 
 ## 📚 파이썬으로 빅데이터 다루기 체험
 
@@ -37,10 +42,7 @@
 
 * 🔗 [실습 자료 링크](https://colab.research.google.com/github/KimPandas/ss/blob/main/ex/01_%ED%8C%90%EB%8B%A4%EC%8A%A4%EB%A1%9C_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%8B%A4%EB%A3%A8%EA%B8%B0_%EC%B2%B4%ED%97%98(%EC%97%B0%EC%8A%B5).ipynb)
 
----
-## 🧭 강의 자료 포크(Fork) 가이드
 
-- [강의 자료 포크 가이드](https://github.com/KimPandas/ok/blob/main/md/fork.md)
 
 ---
 ## 📚 기초 파이썬 강의 수강 신청 안내
