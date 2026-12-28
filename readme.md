@@ -45,8 +45,6 @@
   * [클로드 코드 기본 가이드]()
   * [클로드 코드의 학술적 활용 가이드](https://github.com/KimPandas/ok/blob/main/md/papers3.md)
   * [클로드 코드와 깃 + 깃허브 배포 가이드]()
-    
-    코딩 결과물을 로컬에 내려받아 `.gitignore` 보안 설정, Git 커밋 버전 관리, GitHub 업로드(Push) 및 웹페이지(GitHub Pages) 배포까지 일괄 수행
 
 
 ---
