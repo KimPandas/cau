@@ -124,7 +124,7 @@
 ---
 
 ## 📊 [실전 실습] 공정 데이터 블라인드 트러블 탐지
-- [실습 시나리오 및 단계별 가이드](https://github.com/KimPandas/ok/tree/main/md)
+- [실습 시나리오 및 단계별 가이드](https://github.com/KimPandas/ok/blob/main/md/cheme.md)
 - 🔗 [실습 ipynb 파일 링크](https://colab.research.google.com/github/KimPandas/cnu/blob/main/files/ipynb/cheme(%EC%97%B0%EC%8A%B5).ipynb)
 - [분석 결과](https://github.com/KimPandas/cnu/blob/main/files/ipynb/cheme.ipynb)
 
